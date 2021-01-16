@@ -10,6 +10,7 @@ You should have received a format file (**.json**) from a developer. If not, you
 The format file is needed, as it contains the text-keys and default texts for the game.
 
 Start the language editor and load the format under **File->Load Format**.
+If you don't always want to open the format manually, you can set a path for a default format (that opens upon loading the program) in the settings.
 Now you are ready to start translating!
 
 ## Structure
