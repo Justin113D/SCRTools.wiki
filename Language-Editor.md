@@ -3,7 +3,7 @@ The language editor is used to *translate existing text* data into another langu
 If you are a dev, and are interested in creating such a format file, follow the **Installation** below and then head over to the [devmode guide](https://github.com/Justin113D/SCRTools/wiki/Language-Editor-Dev-Mode)
 
 ## Installation
-Go to the releases section of this repository and look for the **latest LE release** (e.g. **LE-1.0**).
+Go to the **[releases section of this repository](https://github.com/Justin113D/SCRTools/tags)** and look for the **latest LE release** (e.g. **LE-1.0**).
 Simply download the .zip and unpack it at a preferred location.
 Then start **SCRLanguageEditor.exe** and you are good to go!
 
