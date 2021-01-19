@@ -56,7 +56,7 @@ A Parents node purpose is to host more parent nodes and string nodes.
   ...
  ]
 }
+```
 - **Name**: Name of the parent
 - **Description**: A description of what the parent contains
 - **ChildNodes**: The nodes that the parent node hosts
-```
