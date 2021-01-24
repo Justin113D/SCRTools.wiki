@@ -83,3 +83,19 @@ A Parents node purpose is to host more parent nodes and string nodes.
 - **Name**: Name of the parent
 - **Description**: A description of what the parent contains
 - **ChildNodes**: The nodes that the parent node hosts
+
+## How do i use the .lang and .langkey files?
+The resulting files will have the extensions .lang and .langkey.
+For your piece of software, you need one lang file for each language and one langkey file, all of which correspond to the same format version.
+The repository has an example project called "language test", which shows you how to use the files.
+
+### Structure
+The **langkey** file contains all string keys in alphabetical order. Those need to be loaded into a dictionary/hashmap.
+Then, any lang file needs to get loaded. To get the value of a key, read the line in the lang file 4 lines ahead (so, the key on line 1 has its value on line 5 in the lang file).
+This is because the first 4 lines of the lang file contain following meta data:
+1. Format key
+2. Version
+3. Language
+4. Author
+
+After that, the order actual texts start.
