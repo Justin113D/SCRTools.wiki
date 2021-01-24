@@ -22,7 +22,7 @@ The main content of a format file consists of "string" blocks (a **string** is t
 A string block consists of:
 1. **The Key** - the name by which the developers get the text
 2. **The Value** - the text to translate
-3. **The Description** - a description for the text, to help translating it
+3. **The Description** - a description for the text, to help translating it. If you didn't disable it in the settings, then you should also see the original, untranslated text below the description in bold text
 
 There can also be **groupings**, which help with **organizing the format**. They have a **lighter background** compared to the string blocks.
 For example, a game can may have **3 menus**, each with their own texts. A developer could **group each menus' texts together** to help the translators with translating.
