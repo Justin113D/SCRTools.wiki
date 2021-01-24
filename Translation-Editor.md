@@ -3,7 +3,7 @@ The language editor is used to *translate existing text* data into another langu
 If you are a dev, and are interested in creating such a format file, follow the **Installation** below and then head over to the [devmode guide](https://github.com/Justin113D/SCRTools/wiki/Translation-Editor-Dev-Mode)
 
 ## Installation
-The program runs on **DotNET 5.0**, which as of yet is not included in Windows 10, so you'll have to download and install the **runtime** over at **[Microsofts official download page](https://dotnet.microsoft.com/download)**.
+The program runs on **DotNET 5.0**, which as of yet is not included in Windows 10, so you'll have to download and install the **runtime** over at **[Microsofts official download page](https://dotnet.microsoft.com/download)**. (The runtime should set up very fast, as it only takes up ~150 mb)
 
 Then, go to the **[releases section of this repository](https://github.com/Justin113D/SCRTools/tags)** and look for the **latest LE release** (e.g. **LE-1.0**).
 Simply download the .zip and unpack it at a preferred location.
