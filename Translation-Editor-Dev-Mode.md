@@ -1,4 +1,4 @@
-# Language Editor Dev Mode
+# Translation Editor Dev Mode
 While the language editor is primarily used for translating formats, you cannot translate something that hasn't been created yet!
 That is what the developer mode is intended for. In developer mode, you can create string nodes, define their key and default value, group them, automatically assign version id's etc.
 Since the format file is json, you could also create the entire format by hand in a text editor (like we did before, when we still used xml), but using devmode is for most cases a lot easier and requires less button clicks to do something.
